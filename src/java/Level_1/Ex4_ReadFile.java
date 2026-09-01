@@ -17,10 +17,17 @@ public class Ex4_ReadFile {
             System.out.println("Error, invalid file.");
             return;
         }
+
         String nameFile = (args[0]);
-        if(nameFile.endsWith(".txt")) {
+        readFile(nameFile);
+
+    }
+
+    public static void readFile(String nameFile) {
+        if (nameFile.endsWith(".txt")) {
             try (BufferedReader archive = new BufferedReader(new FileReader(nameFile))) {
                 String line = archive.readLine();
+                System.out.println("Content of " + nameFile + ":");
                 while (line != null) {
                     System.out.println(line);
                     line = archive.readLine();
@@ -28,8 +35,7 @@ public class Ex4_ReadFile {
             } catch (IOException e) {
                 System.out.println("The file could not be read: " + e.getMessage());
             }
-        }
-        else {
+        } else {
             System.out.println("Enter a 'txt' file.");
         }
     }
