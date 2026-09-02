@@ -1,4 +1,4 @@
-package Level_1;
+package Level_1.Ex3_SaveFile;
 
 import java.io.BufferedWriter;
 import java.io.File;
@@ -41,8 +41,8 @@ public class Ex3_SaveFile {
         }
     }
 
-    public static void saveFile(File directory, char type, File file) {
-        String filePath = directory + File.separator + "dateFile.txt";
+    public static void saveFile(File rootDirectory, char type, File file) {
+        String filePath = rootDirectory + File.separator + "dateFile.txt";
         final SimpleDateFormat formatDate = new SimpleDateFormat("dd-MM-yyyy HH:mm:ss");
         Date date = new Date(file.lastModified());
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(filePath, true))) {

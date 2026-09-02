@@ -1,4 +1,4 @@
-package Level_1;
+package Level_1.Ex2_DirectoryTree;
 
 import java.io.File;
 import java.text.SimpleDateFormat;
