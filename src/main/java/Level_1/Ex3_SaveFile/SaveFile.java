@@ -9,7 +9,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.Date;
 
-public class Ex3_SaveFile {
+public class SaveFile {
     public static void main(String[] args) {
         if (args.length != 1) {
             System.out.println("Error, enter a directory.");
@@ -21,6 +21,8 @@ public class Ex3_SaveFile {
             return;
         }
         listDirectory(directory, directory);
+        System.out.println("File saved in " + directory);
+
     }
 
     public static void listDirectory(File directory, File rootDirectory) {

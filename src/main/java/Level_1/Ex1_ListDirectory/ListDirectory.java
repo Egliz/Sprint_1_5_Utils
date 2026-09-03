@@ -4,7 +4,7 @@ import java.io.File;
 import java.util.Arrays;
 import java.util.Comparator;
 
-public class Ex1_ListDirectory {
+public class ListDirectory {
     public static void main(String[] args) {
 
         if (args.length != 1) {

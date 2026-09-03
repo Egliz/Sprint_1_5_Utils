@@ -5,7 +5,7 @@ import java.io.File;
 import java.io.FileReader;
 import java.io.IOException;
 
-public class Ex4_ReadFile {
+public class ReadFile {
     public static void main(String[] args) {
 
         if (args.length != 1) {

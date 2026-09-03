@@ -6,7 +6,7 @@ import java.util.Arrays;
 import java.util.Comparator;
 import java.util.Date;
 
-public class Ex2_DirectoryTree {
+public class DirectoryTree {
     public static void main(String[] args) {
 
         if (args.length != 1) {
