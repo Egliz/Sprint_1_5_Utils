@@ -34,8 +34,6 @@ public class FileProperties {
         String configPath =".." + File.separator +
                 "Resources" + File.separator
                 + "config.properties";
-        System.out.println(configPath);
-        System.out.println(new File(configPath).getAbsolutePath());
         try(FileInputStream fileInput = new FileInputStream(configPath)) {
             properties.load(fileInput);
         } catch (IOException e) {
